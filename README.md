@@ -11,3 +11,4 @@
 9. Tuần 9_Cá nhân_ Làm gg docs + file pdf M01 - BatchGD_Regression. Hoàn thành lúc 12h 6/11.
 10. Tuần 10_Cá nhân+Nhóm_ Làm gg docs + file pdf M02 – MLP+Làm BTL02. Hoàn thành lúc 10h 16/11.
 11. Tuần 11_Cá nhân+Nhóm_ Làm BT05 + M03 + BTL03. Hoàn thành 12h 25/11.
+12. Tuần 12_Cá nhân_Làm M04. Hoàn thành 12h 30/11.
